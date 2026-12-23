@@ -117,7 +117,12 @@ All four queries are in [`queries.sql`](queries.sql), in order, and each is labe
 
 ## Viva Video
 
-[Viva video]()
+[Viva video](https://drive.google.com/file/d/1gU1rfV-53rz5REQooKldUFPoKAiVEQP6/view?usp=sharing)
+
+1. Primary keys. What is a primary key? What properties must it have, and why do they matter when identifying a row?
+2. Foreign keys. What is a foreign key? How does it help maintain valid relationships between tables?
+3. Filtering. How do WHERE and HAVING differ? Explain what each clause filters and when it applies in a grouped query.
+4. Joins. How do INNER JOIN and LEFT JOIN differ? Explain what each returns when a row in the left table has no match in the right table.
 
 ## Conclusion
 
